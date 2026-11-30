@@ -17,11 +17,11 @@
    "season": "2026"
   },
   "lvbp": {
-   "games": 256,
+   "games": 258,
    "season": "2026"
   },
   "lbprc": {
-   "games": 84,
+   "games": 86,
    "season": "2026"
   },
   "afl": {
@@ -310,6 +310,53 @@
   {
    "posted_at": "2026-11-23T17:39:24+01:00",
    "media_id": "18150106633576975",
+   "leagues": [
+    "aapb",
+    "abl",
+    "afl",
+    "apbn",
+    "atlantic",
+    "austria",
+    "belgium",
+    "california",
+    "carolina",
+    "cbl",
+    "cpb",
+    "cpbl",
+    "d1",
+    "dbl",
+    "dhb",
+    "eastern",
+    "elitserien",
+    "extraliga",
+    "frontier",
+    "fsl",
+    "hoofdklasse",
+    "il",
+    "kbo",
+    "lbprc",
+    "lidom",
+    "lmb",
+    "lmp",
+    "lpb",
+    "lvbp",
+    "midwest",
+    "mlb",
+    "nbl",
+    "nla",
+    "northwest",
+    "npb",
+    "npbfarm",
+    "pcl",
+    "sally",
+    "seriea",
+    "southern",
+    "texas"
+   ]
+  },
+  {
+   "posted_at": "2026-11-30T17:38:10+01:00",
+   "media_id": "18250843666313527",
    "leagues": [
     "aapb",
     "abl",

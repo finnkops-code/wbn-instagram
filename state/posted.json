@@ -1458,6 +1458,19 @@
       "tags": null,
       "collaborators": null,
       "posted_at": "2026-11-30T08:37:11+01:00"
+    },
+    {
+      "url": "standings:2026-11-30",
+      "headline": "Weekly standings Nov 30, 2026: LVBP, LBPRC",
+      "slot": "standings",
+      "image": "posts/standings-2026-11-30-1.jpg",
+      "media_id": "18250843666313527",
+      "facebook_post_id": "924847174034802_122152157481132879",
+      "tags": null,
+      "collaborators": [
+        "worldbaseballhq"
+      ],
+      "posted_at": "2026-11-30T17:38:10+01:00"
     }
   ]
 }
