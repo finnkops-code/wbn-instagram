@@ -1,0 +1,97 @@
+{
+ "slug": "potw-2026-w48",
+ "week_label": "NOV 23–29, 2026",
+ "first": "Rodolfo",
+ "last": "Castro",
+ "team": "Estrellas Orientales",
+ "league": "lidom",
+ "photo": "assets/potw/potw-2026-w48.jpg",
+ "crop": [
+  78,
+  0,
+  1121,
+  1304
+ ],
+ "v_align": 0.0,
+ "credit": null,
+ "stats": [
+  [
+   ".412",
+   "AVG"
+  ],
+  [
+   "3",
+   "HR"
+  ],
+  [
+   "7",
+   "RBI"
+  ],
+  [
+   "1.503",
+   "OPS"
+  ]
+ ],
+ "games": [
+  {
+   "date": "Tue Nov 24",
+   "opp": "at Tigres del Licey",
+   "line": "0-1"
+  },
+  {
+   "date": "Wed Nov 25",
+   "opp": "vs Tigres del Licey",
+   "line": "2-4 · RBI · BB"
+  },
+  {
+   "date": "Fri Nov 27",
+   "opp": "vs Toros del Este",
+   "line": "1-4 · HR · RBI"
+  },
+  {
+   "date": "Sat Nov 28",
+   "opp": "at Toros del Este",
+   "line": "2-4 · 3B"
+  },
+  {
+   "date": "Sun Nov 29",
+   "opp": "vs Gigantes del Cibao",
+   "line": "2-4 · 2 HR · 5 RBI"
+  }
+ ],
+ "highlight": "3 home runs. Best game: 2-4, 2 HR, 5 RBI vs Gigantes del Cibao on Sun Nov 29.",
+ "evaluated": "1,068 players · 8 leagues",
+ "race": [
+  {
+   "name": "Rodolfo Castro",
+   "league": "lidom",
+   "line": "7-for-17 · 3 HR · 3B · 7 RBI",
+   "winner": true
+  },
+  {
+   "name": "Brenden Dixon",
+   "league": "atlantic",
+   "line": "16-for-43 · 9 HR · 6 SB · 17 RBI"
+  },
+  {
+   "name": "Victor Bericoto",
+   "league": "lvbp",
+   "line": "9-for-15 · 3 HR · 8 RBI"
+  },
+  {
+   "name": "J.P. Martínez",
+   "league": "lmp",
+   "line": "11-for-26 · 4 HR · 9 RBI"
+  },
+  {
+   "name": "Kota Hirayama",
+   "league": "abl",
+   "line": "7-for-11 · HR · 5 RBI"
+  },
+  {
+   "name": "Brian Navarreto",
+   "league": "lbprc",
+   "line": "4-for-12 · 3 HR · 6 RBI"
+  }
+ ]
+}
