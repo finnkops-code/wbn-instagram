@@ -503,7 +503,7 @@ def cmd_prepare(force: bool = False, dry: bool = False) -> bool:
         post = {"url": f"potw:{spec['slug']}", "headline": f"World Player of the Week {spec['week_label']}: {c['name']}",
                 "generator": ["tools/potw_post.py", f"slides/{spec['slug']}.json"],
                 "images": [f"{spec['slug']}-1.jpg", f"{spec['slug']}-2.jpg"], "caption": caption,
-                "caption_facebook": caption_fb, "collaborators": [], "potw_week": str(start),
+                "caption_facebook": caption_fb, "collaborators": [], "league": c.get("league"), "potw_week": str(start),
                 "photo_source": photo["page"]}
         post_f = ROOT / "slides" / f"{spec['slug']}-post.json"
         post_f.write_text(json.dumps(post, indent=2, ensure_ascii=False), encoding="utf-8")

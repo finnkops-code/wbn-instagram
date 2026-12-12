@@ -710,6 +710,12 @@
       "worldbaseballhq"
     ]
   },
+  "league_collaborators": {
+    "_comment": "Always invited as Instagram collaborator on posts from that league (article URL /news/<key>/ or Player of the Week league). Max 3 collaborators per post.",
+    "abl": [
+      "ablinsider"
+    ]
+  },
   "auto_accept_collaborators": [
     "nachoe_baseball"
   ],

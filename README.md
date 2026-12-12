@@ -73,3 +73,9 @@ Werkt de pagina *API setup with Unified login* niet, dan kan de bot ook via de a
 ## Teamprijzen en selecties (vast format)
 
 Gold Gloves, Golden Gloves, Defensive Awards, All-Star-/All-League-teams, Best Nine en All-MLB krijgen automatisch het vaste "veld"-format (`team_award.py`): een cover met de artikelfoto en daarna per groep (AL/NL, Central/Pacific, First/Second Team) alle winnaars op hun positie op een honkbalveld, met officiële portretfoto's (MLB Stats API, npb.jp, koreabaseball.com). Meerdere pitchers krijgen een eigen slide; DH/utility staat naast de thuisplaat. Geen foto te vinden? Dan het teamlogo. Een foto vastzetten kan in `player_photos.json` (naam → foto-URL). Dit gebeurt zowel bij automatische keuzes als bij `prepare-url`.
+
+## Vaste collaborators per competitie
+`config.json` → `league_collaborators`: per competitie-key (zoals in de artikel-URL `/news/<key>/`) de accounts die
+automatisch als collaborator worden uitgenodigd op elke post van die competitie (artikelposts, award-posts en
+Player of the Week). Ze komen bovenop eventueel handmatig opgegeven collaborators, met een maximum van 3.
+Nu: `abl` → `ablinsider`.

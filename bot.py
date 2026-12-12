@@ -1029,11 +1029,29 @@ def cmd_collabs():
               f"{msg} {'' if ok else a.text[:300]}", flush=True)
 
 
+def league_collaborators(p: dict) -> list[str]:
+    """Standing collaborators for a league (config: league_collaborators), based on the post's league."""
+    url = p.get("url") or ""
+    key = (p.get("league") or (league_slug(url) if url.startswith("http") else "")).lower()
+    return [c.lstrip("@") for c in CFG.get("league_collaborators", {}).get(key, [])]
+
+
+def with_league_collaborators(p: dict) -> list[str]:
+    out = []
+    for c in (p.get("collaborators") or []) + league_collaborators(p):
+        if c.lower() not in {o.lower() for o in out}:
+            out.append(c)
+    return out[:3]
+
+
 def cmd_publish():
     if not PENDING_FILE.exists():
         log("Nothing pending.")
         return
     p = json.loads(PENDING_FILE.read_text(encoding="utf-8"))
+    p["collaborators"] = with_league_collaborators(p)
+    if p["collaborators"]:
+        log(f"Collaborators: {', '.join(p['collaborators'])}")
     image_url = pinned_image_url(p["image_url"])
     extra_urls = [pinned_image_url(CFG["image_base_url"] + n) for n in p.get("extra_images") or []]
     log(f"Image: {image_url}  (+{len(extra_urls)} slides)")
