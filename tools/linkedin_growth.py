@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from bot import MARGIN, ON_DARK, ON_DARK_2, PETROL_DEEP, PETROL_LINE, RED, RED_BRIGHT, WHITE, W, H, draw_chevrons, font
 
-SESS = (191, 144, 44)   # #BF902C  (validated pair on the dark petrol surface)
+SESS = (226, 59, 59)    # #E23B3B  (validated pair on the dark petrol surface)
 USERS = (79, 163, 217)  # #4FA3D9
 
 
