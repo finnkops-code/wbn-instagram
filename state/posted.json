@@ -1858,6 +1858,19 @@
       "tags": null,
       "collaborators": null,
       "posted_at": "2026-12-16T12:46:20+01:00"
+    },
+    {
+      "url": "https://worldbaseballnews.org/news/abl/abl-stolen-bases-hit-batters-records-2026-27/",
+      "headline": "ABL Stolen-Base and Hit-by-Pitch Rates Reach Record Highs",
+      "slot": "score 50",
+      "image": "posts/abl-stolen-bases-hit-batters-records-2026-27.jpg",
+      "media_id": "17974524906208002",
+      "facebook_post_id": "924847174034802_122153953707132879",
+      "tags": null,
+      "collaborators": [
+        "ablinsider"
+      ],
+      "posted_at": "2026-12-16T22:06:14+01:00"
     }
   ]
 }
