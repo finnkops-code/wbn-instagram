@@ -1,0 +1,92 @@
+{
+ "slug": "potw-2026-w50",
+ "week_label": "DEC 7–13, 2026",
+ "first": "Luis",
+ "last": "García Jr.",
+ "team": "Gigantes del Cibao",
+ "league": "lidom",
+ "photo": "assets/potw/potw-2026-w50.jpg",
+ "crop": [
+  330,
+  0,
+  870,
+  675
+ ],
+ "v_align": 0.0,
+ "credit": null,
+ "stats": [
+  [
+   ".562",
+   "AVG"
+  ],
+  [
+   "3",
+   "HR"
+  ],
+  [
+   "6",
+   "RBI"
+  ],
+  [
+   "1.963",
+   "OPS"
+  ]
+ ],
+ "games": [
+  {
+   "date": "Mon Dec 7",
+   "opp": "vs Leones del Escogido",
+   "line": "0-3"
+  },
+  {
+   "date": "Wed Dec 9",
+   "opp": "vs Tigres del Licey",
+   "line": "3-5 · HR · 2B · 2 RBI"
+  },
+  {
+   "date": "Sat Dec 12",
+   "opp": "at Aguilas Cibaenas",
+   "line": "2-4 · HR · 2B · 2 RBI · BB"
+  },
+  {
+   "date": "Sun Dec 13",
+   "opp": "at Estrellas Orientales",
+   "line": "4-4 · HR · 2 2B · 2 RBI"
+  }
+ ],
+ "highlight": "3 home runs. Best game: 4-4, HR, 2 2B, 2 RBI at Estrellas Orientales on Sun Dec 13.",
+ "evaluated": "1,067 players · 5 leagues",
+ "race": [
+  {
+   "name": "Luis García Jr.",
+   "league": "lidom",
+   "line": "9-for-16 · 3 HR · 6 RBI",
+   "winner": true
+  },
+  {
+   "name": "Romer Cuadrado",
+   "league": "lvbp",
+   "line": "12-for-23 · 3 HR"
+  },
+  {
+   "name": "Jorge Alfaro",
+   "league": "lmp",
+   "line": "14-for-28 · 2 HR · 10 RBI"
+  },
+  {
+   "name": "Brent Iredale",
+   "league": "abl",
+   "line": "7-for-15 · 3 HR · 5 RBI"
+  },
+  {
+   "name": "Isan Díaz",
+   "league": "lbprc",
+   "line": "7-for-18 · 3 HR · 8 RBI"
+  },
+  {
+   "name": "Ronny Simon",
+   "league": "lidom",
+   "line": "12-for-23 · 2 3B · 6 SB · 6 RBI"
+  }
+ ]
+}
