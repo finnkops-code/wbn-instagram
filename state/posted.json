@@ -1915,6 +1915,19 @@
       "tags": null,
       "collaborators": null,
       "posted_at": "2026-12-18T00:39:53+01:00"
+    },
+    {
+      "url": "https://worldbaseballnews.org/news/abl/max-durrington-cycle-brisbane-bandits-perth-heat/",
+      "headline": "Max Durrington Hits for Cycle as Brisbane Bandits Rally Past Perth Heat",
+      "slot": "score 59",
+      "image": "posts/max-durrington-cycle-brisbane-bandits-perth-heat.jpg",
+      "media_id": "17899044333434077",
+      "facebook_post_id": "924847174034802_122154099537132879",
+      "tags": null,
+      "collaborators": [
+        "ablinsider"
+      ],
+      "posted_at": "2026-12-18T10:39:14+01:00"
     }
   ]
 }
