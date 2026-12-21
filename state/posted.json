@@ -1983,6 +1983,19 @@
       "tags": null,
       "collaborators": null,
       "posted_at": "2026-12-21T02:35:02+01:00"
+    },
+    {
+      "url": "https://worldbaseballnews.org/news/abl/sydney-blue-sox-adelaide-6-5-seven-game-skid/",
+      "headline": "Sydney Blue Sox Hold Off Adelaide 6-5, End Seven-Game Skid in Matchup",
+      "slot": "score 16",
+      "image": "posts/sydney-blue-sox-adelaide-6-5-seven-game-skid.jpg",
+      "media_id": "18050823716684889",
+      "facebook_post_id": "924847174034802_122154406293132879",
+      "tags": null,
+      "collaborators": [
+        "ablinsider"
+      ],
+      "posted_at": "2026-12-21T08:55:54+01:00"
     }
   ]
 }
