@@ -1,0 +1,97 @@
+{
+ "slug": "potw-2026-w51",
+ "week_label": "DEC 14–20, 2026",
+ "first": "Javier",
+ "last": "Sanoja",
+ "team": "Cardenales de Lara",
+ "league": "lvbp",
+ "photo": "assets/potw/potw-2026-w51.jpg",
+ "crop": [
+  330,
+  0,
+  870,
+  675
+ ],
+ "v_align": 0.0,
+ "credit": null,
+ "stats": [
+  [
+   ".609",
+   "AVG"
+  ],
+  [
+   "3",
+   "HR"
+  ],
+  [
+   "15",
+   "RBI"
+  ],
+  [
+   "1.727",
+   "OPS"
+  ]
+ ],
+ "games": [
+  {
+   "date": "Tue Dec 15",
+   "opp": "at Caribes de Anzoategui",
+   "line": "1-4 · HR · 3 RBI · BB"
+  },
+  {
+   "date": "Wed Dec 16",
+   "opp": "at Caribes de Anzoategui",
+   "line": "4-5 · HR · 2B · 6 RBI · BB"
+  },
+  {
+   "date": "Fri Dec 18",
+   "opp": "vs Bravos de Margarita",
+   "line": "3-5 · 2 RBI"
+  },
+  {
+   "date": "Sat Dec 19",
+   "opp": "vs Leones del Caracas",
+   "line": "2-4"
+  },
+  {
+   "date": "Sun Dec 20",
+   "opp": "vs Leones del Caracas",
+   "line": "4-5 · HR · 2B · 4 RBI"
+  }
+ ],
+ "highlight": "3 home runs. Best game: 4-5, HR, 2B, 6 RBI, BB at Caribes de Anzoategui on Wed Dec 16.",
+ "evaluated": "1,052 players · 5 leagues",
+ "race": [
+  {
+   "name": "Javier Sanoja",
+   "league": "lvbp",
+   "line": "14-for-23 · 3 HR · 15 RBI",
+   "winner": true
+  },
+  {
+   "name": "Alex Hall",
+   "league": "abl",
+   "line": "6-for-12 · 3 HR"
+  },
+  {
+   "name": "Jorge Alfaro",
+   "league": "lmp",
+   "line": "10-for-22 · HR · 3 3B · 8 RBI"
+  },
+  {
+   "name": "Lisbel Diaz",
+   "league": "lbprc",
+   "line": "15-for-26 · 5 SB · 9 RBI"
+  },
+  {
+   "name": "Julio Carreras",
+   "league": "lidom",
+   "line": "7-for-15 · 2 HR · 5 RBI"
+  },
+  {
+   "name": "Aron Estrada",
+   "league": "lvbp",
+   "line": "10-for-19 · HR · 3B · 4 SB"
+  }
+ ]
+}
