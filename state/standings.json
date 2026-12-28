@@ -9,19 +9,19 @@
    "season": "2026"
   },
   "lidom": {
-   "games": 288,
+   "games": 300,
    "season": "2026"
   },
   "lmp": {
-   "games": 576,
+   "games": 636,
    "season": "2026"
   },
   "lvbp": {
-   "games": 414,
+   "games": 448,
    "season": "2026"
   },
   "lbprc": {
-   "games": 200,
+   "games": 226,
    "season": "2026"
   },
   "afl": {
@@ -93,7 +93,7 @@
    "season": "2026"
   },
   "apbn": {
-   "games": 84,
+   "games": 108,
    "season": "2026"
   },
   "hoofdklasse": {
@@ -161,7 +161,7 @@
    "season": "2026"
   },
   "abl": {
-   "games": 76,
+   "games": 88,
    "season": "2026"
   }
  },
@@ -451,6 +451,53 @@
   {
    "posted_at": "2026-12-21T18:59:47+01:00",
    "media_id": "18134095234865480",
+   "leagues": [
+    "aapb",
+    "abl",
+    "afl",
+    "apbn",
+    "atlantic",
+    "austria",
+    "belgium",
+    "california",
+    "carolina",
+    "cbl",
+    "cpb",
+    "cpbl",
+    "d1",
+    "dbl",
+    "dhb",
+    "eastern",
+    "elitserien",
+    "extraliga",
+    "frontier",
+    "fsl",
+    "hoofdklasse",
+    "il",
+    "kbo",
+    "lbprc",
+    "lidom",
+    "lmb",
+    "lmp",
+    "lpb",
+    "lvbp",
+    "midwest",
+    "mlb",
+    "nbl",
+    "nla",
+    "northwest",
+    "npb",
+    "npbfarm",
+    "pcl",
+    "sally",
+    "seriea",
+    "southern",
+    "texas"
+   ]
+  },
+  {
+   "posted_at": "2026-12-28T21:51:17+01:00",
+   "media_id": "17906573568615260",
    "leagues": [
     "aapb",
     "abl",

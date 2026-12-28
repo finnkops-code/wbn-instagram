@@ -2207,6 +2207,19 @@
       "tags": null,
       "collaborators": null,
       "posted_at": "2026-12-28T02:43:59+01:00"
+    },
+    {
+      "url": "standings:2026-12-28",
+      "headline": "Weekly standings Dec 28, 2026: LIDOM, LMP, LVBP, LBPRC, Nicaraguan League, ABL",
+      "slot": "standings",
+      "image": "posts/standings-2026-12-28-1.jpg",
+      "media_id": "17906573568615260",
+      "facebook_post_id": "924847174034802_122155163259132879",
+      "tags": null,
+      "collaborators": [
+        "worldbaseballhq"
+      ],
+      "posted_at": "2026-12-28T21:51:17+01:00"
     }
   ]
 }
