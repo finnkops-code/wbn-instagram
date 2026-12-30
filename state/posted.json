@@ -2253,6 +2253,19 @@
       "tags": null,
       "collaborators": null,
       "posted_at": "2026-12-30T02:21:31+01:00"
+    },
+    {
+      "url": "https://worldbaseballnews.org/news/abl/adelaide-giants-perth-heat-abl-sweep/",
+      "headline": "Adelaide Giants Rally Past Perth 8–7 to Complete ABL Sweep",
+      "slot": "score 12",
+      "image": "posts/adelaide-giants-perth-heat-abl-sweep.jpg",
+      "media_id": "17883379605651214",
+      "facebook_post_id": "924847174034802_122155335843132879",
+      "tags": null,
+      "collaborators": [
+        "ablinsider"
+      ],
+      "posted_at": "2026-12-30T09:42:23+01:00"
     }
   ]
 }
