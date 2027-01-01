@@ -2321,6 +2321,19 @@
       "tags": null,
       "collaborators": null,
       "posted_at": "2027-01-01T01:39:30+01:00"
+    },
+    {
+      "url": "https://worldbaseballnews.org/news/abl/alex-wells-complete-game-shutout-perth/",
+      "headline": "Alex Wells Throws 13-Strikeout Complete-Game Shutout Against Perth",
+      "slot": "score 34",
+      "image": "posts/alex-wells-complete-game-shutout-perth.jpg",
+      "media_id": "18357862492282240",
+      "facebook_post_id": "924847174034802_122155535301132879",
+      "tags": null,
+      "collaborators": [
+        "ablinsider"
+      ],
+      "posted_at": "2027-01-01T08:41:44+01:00"
     }
   ]
 }
