@@ -60,7 +60,7 @@ def fmt(n):
     return f"{n / 1000:.1f}K".replace(".0K", "K") if n >= 1000 else str(n)
 
 
-def main(csv, out, first="2026-06"):
+def main(csv, out, first="2026-06", title=("GET ON", "BOARD NOW."), lead_label=None):
     rows = monthly(csv, first)
     last, prev, base = rows[-1], rows[-2], rows[0]
     canvas = Image.new("RGBA", (W, H), PETROL_DEEP + (255,))
@@ -76,13 +76,14 @@ def main(csv, out, first="2026-06"):
     d.rounded_rectangle([x + 8, 63, x + 8 + lw + 28, 101], radius=8, fill=RED)
     d.text((x + 22, 82), lab, font=f_chip, fill=WHITE, anchor="lm")
     f = font("oswald-700", 104)
-    d.text((MARGIN, 120), "GET ON", font=f, fill=WHITE)
-    d.text((MARGIN, 228), "BOARD NOW.", font=f, fill=RED_BRIGHT)
+    d.text((MARGIN, 120), title[0], font=f, fill=WHITE)
+    d.text((MARGIN, 228), title[1], font=f, fill=RED_BRIGHT)
     d.text((MARGIN, 372), f"Monthly visitors on worldbaseballnews.org, {base['label'].title()}–{last['label'].title()} 2026",
            font=font("figtree-700", 26), fill=ON_DARK)
 
     # headline numbers
-    stats = [(fmt(last["sessions_p"]), f"SESSIONS IN {last['label']}*"),
+    star = "*" if last["partial"] else ""
+    stats = [(fmt(last["sessions_p"]), f"SESSIONS IN {last['label']}{star}"),
              (f"×{last['sessions_p'] / base['sessions']:.0f}", f"SINCE {base['label']}"),
              (f"+{(last['sessions_p'] / prev['sessions'] - 1) * 100:.0f}%", f"VS {prev['label']}")]
     cw = (W - 2 * MARGIN) / 3
@@ -114,14 +115,17 @@ def main(csv, out, first="2026-06"):
         bar(canvas, cx + 1, bw, base_y, r["users"] * sc, r["users_p"] * sc, USERS)
         d = ImageDraw.Draw(canvas)
         d.text((cx, base_y + 30), r["label"], font=font("oswald-600", 24), fill=WHITE if r is last else ON_DARK, anchor="mm")
-        if r is last or r is prev:
+        if i >= len(rows) - 3:
             d.text((cx - bw / 2 - 1, base_y - r["sessions_p"] * sc - 16), fmt(r["sessions_p"]),
                    font=font("figtree-800", 20), fill=WHITE, anchor="ms")
     # legend
     ly = 600
     lx = left
     f_l = font("figtree-800", 20)
-    for name, col, proj in [("Sessions", SESS, False), ("Users", USERS, False), ("Projected", ON_DARK, True)]:
+    legend = [("Sessions", SESS, False), ("Users", USERS, False)]
+    if any(r["partial"] and r["through"].day < 28 for r in rows):
+        legend.append(("Projected", ON_DARK, True))
+    for name, col, proj in legend:
         if proj:
             canvas.alpha_composite(hatch(22, 22, ON_DARK), (int(lx), ly - 11))
             d.rectangle([lx, ly - 11, lx + 22, ly + 11], outline=ON_DARK, width=2)
@@ -130,8 +134,14 @@ def main(csv, out, first="2026-06"):
         d.text((lx + 32, ly), name, font=f_l, fill=WHITE, anchor="lm")
         lx += 32 + d.textlength(name, font=f_l) + 34
 
-    note = (f"*{last['label'].title()} projected from the run rate through {last['through']:%b} {last['through'].day}. "
-            "Users = daily active users summed per month. Source: Google Analytics 4.")
+    if last["partial"] and last["through"].day >= 28:
+        note = (f"*{last['label'].title()} through the {last['through'].day}th, final day(s) estimated. "
+                "Users = daily active users summed per month. Source: Google Analytics 4.")
+    elif last["partial"]:
+        note = (f"*{last['label'].title()} projected from the run rate through {last['through']:%b} {last['through'].day}. "
+                "Users = daily active users summed per month. Source: Google Analytics 4.")
+    else:
+        note = "Users = daily active users summed per month. Source: Google Analytics 4."
     d.text((MARGIN, 1238), note, font=font("figtree-500", 17), fill=ON_DARK_2)
     d.text((MARGIN, H - 54), "worldbaseballnews.org/partners", font=font("figtree-700", 22), fill=ON_DARK, anchor="ls")
     canvas.convert("RGB").save(out, "PNG")
